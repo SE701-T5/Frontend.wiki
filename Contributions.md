@@ -41,4 +41,5 @@ General fields of contributions for each contributor is as follows:
 - Login page
 - Logout page
 - User Creation page
+- New Community Creation page
 
