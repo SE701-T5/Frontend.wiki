@@ -6,7 +6,7 @@ Contributors to this repo are as follows:
 - Hyung — `hpar461`
 - Trinh — `Tvo465`
 - Yu Chen — `yuchendong13`
-- Yumi — `Chai-xiaoqi`
+- Yumi — `Chai-xiaoqi` `Xiaoqi510`
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
