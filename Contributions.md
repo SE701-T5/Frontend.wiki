@@ -49,8 +49,12 @@ General fields of contributions for each contributor is as follows:
 - Post page (for commenting)
 
 ### Yu Chen
-- Fundamental page layouts and home page, new post page, and post page layout for UI prototype
-- Set up homepage, 
+- Fundamental page layouts and home page, new post page, and post page layout for UI prototype on Figma
+- Home page layout
+- New Post page
+- Communities page
+- Popular Community component
+- Community Preview component
 - Set up required libraries for the repository.
 
 ### Yumi
