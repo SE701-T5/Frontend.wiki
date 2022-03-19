@@ -38,7 +38,7 @@ Absent:
 
 ---
 
-# Saturday, 12 March [Frontend]
+# 12/03/2022 | Frontend
 Present: Trinh, Xiaoqi, Chris, Hyung
 
 Apologies: Yu Chen
@@ -70,7 +70,7 @@ Absent:
 
 ---
 
-# 14/03/2022 Full Team
+# 14/03/2022 | Full Team
 Present: Chris, Dave, Hyung, Kimsong, Minxing, Quzhi, Adam, Trinh, Xiaoqi, Yuchen, Ethan
 
 Apologies:  
