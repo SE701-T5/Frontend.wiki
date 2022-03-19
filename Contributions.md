@@ -6,7 +6,7 @@ Contributors to this repo are as follows:
 - Hyung — `hpar461`
 - Trinh — `Tvo465`
 - Yu Chen — `yuchendong13`
-- Yumi — `Chai-xiaoqi` `Xiaoqi510`
+- Yumi — `Chai-xiaoqi`, `Xiaoqi510`
 
 *\*Following list is in the format of: {Name} - {participated github username}*
 
@@ -15,21 +15,38 @@ Contributors to this repo are as follows:
 General fields of contributions for each contributor is as follows:
 
 ### Chris
-- Team organization
+- Team Lead - This involves:
+  - leading group meetings and planning sessions
+  - Making key decisions regarding the team, such as planning when to have meetings and what deadlines to meet (if appropriate)
+  - General administrative duties such as:
+    - Making sure everyone is in the organisation
+    - Setting up accounts for Netlify, Heroku, MongoDB Atlas, Gmail and ensuring everyone has access via the team gmail account.
+- Frontend Lead - This involves: 
+  - Making key design decisions for the user interface and technologies being used
+  - Helping other team members get unstuck/get started with new features/issues
+  - Managing the frontend repository:
+    - Reviewing and approving all frontend pull requests
 - Overall design of UI prototype 
 - Header component of UI prototype
-- Repository Administration
-- Repository Documentations
-- Repository set up
+- Setup create-react-app frontend repository
+- Added readme.md to frontend repository
+- Setup continuous deployment and integration via Netlify for frontend repository
+- Added multi-image upload capabilities to new post page
+- Added search filtering capabilities to the search page
+- Added fixes to the login/register/forgot password pages to use SPA router features
+- General Enhancements (UI/bug fixes)
 
 ### Hyung
 - Communities Page of UI prototype
 - Header component
 - General Enhancements (UI/bug fixes)
+- Frontend Wiki
 
 ### Trinh
 - Nav Bar component for UI prototype
 - Post Preview component
+- Posts page
+- Post page (for commenting)
 
 ### Yu Chen
 - Fundamental page layouts and home page, new post page, and post page layout for UI prototype
@@ -39,7 +56,8 @@ General fields of contributions for each contributor is as follows:
 ### Yumi
 - Login & user registeration pages for UI prototype
 - Login page
-- Logout page
-- User Creation page
+- Register page
+- Forgot password page
 - New Community Creation page
+
 
