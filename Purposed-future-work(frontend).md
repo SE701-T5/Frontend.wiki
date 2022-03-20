@@ -1,3 +1,5 @@
+**The following is the future work plan proposed by the front-end team for UNI FORUM project:**
+
 1. Connect to backend 
    * Make comments and upvotes responsive
    * Submit post form to database
