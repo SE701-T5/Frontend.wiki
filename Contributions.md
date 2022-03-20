@@ -56,6 +56,7 @@ General fields of contributions for each contributor is as follows:
 - Popular Community component
 - Community Preview component
 - Set up required libraries for the repository.
+- Set up frontend issues backlog for next team
 
 ### Yumi
 - Login & user registeration pages for UI prototype
