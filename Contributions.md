@@ -64,5 +64,5 @@ General fields of contributions for each contributor is as follows:
 - Register page
 - Forgot password page
 - New Community Creation page
-
+- Wiki page(purposed future work)
 
