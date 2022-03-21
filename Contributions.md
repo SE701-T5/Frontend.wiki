@@ -42,6 +42,10 @@ General fields of contributions for each contributor is as follows:
 - General Enhancements (UI/bug fixes)
 - Frontend Wiki
 
+### Qunzhi Zhou
+- Community Page implementation (merged to main branch)
+- Implemented new communities page (not merged)
+
 ### Trinh
 - Nav Bar component for UI prototype
 - Post Preview component
