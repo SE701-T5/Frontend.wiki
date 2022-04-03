@@ -94,4 +94,4 @@ General fields of contributions for each contributor is as follows:
 ### Team 4 Contribution for A2
 | Name              | Type of Contribution | Short Description                             | Date     |
 |-------------------|----------------------|-----------------------------------------------|----------|
-|  |               |                             |  |
+|                   |                      |                                               |          |
