@@ -97,5 +97,6 @@ General fields of contributions for each contributor is as follows:
 | Fraser McCallum   | Development          | API Hooks                                     | 16th March |
 | Fraser McCallum   | Development          | Integrating app and fixing for demo           | 3rd April  |
 | Samuel Chen       | Development          | Connecting user endpoints                     | 28th March |
-| Aryan S Ronee     | Development          | Profile Page Custom Hooks                     | 27th March |
+| Aryan S Ronee     | Development          | Profile Page Custom Search Hook               | 27th March |
 | Akash Ashok       | Development          | Profile Page                                  | 27th March |
+| Maggie Pedersen   | Development          | Profile Page Posts and Custom Search Hook     | 27th March |
