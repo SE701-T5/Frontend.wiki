@@ -100,3 +100,5 @@ General fields of contributions for each contributor is as follows:
 | Aryan S Ronee     | Development          | Profile Page Custom Search Hook               | 27th March |
 | Akash Ashok       | Development          | Profile Page                                  | 27th March |
 | Maggie Pedersen   | Development          | Profile Page Posts and Custom Search Hook     | 27th March |
+| Peter Zhong       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
+| Kelvin Shen       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
