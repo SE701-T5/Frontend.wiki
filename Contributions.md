@@ -96,3 +96,4 @@ General fields of contributions for each contributor is as follows:
 |-------------------|----------------------|-----------------------------------------------|------------|
 | Fraser McCallum   | Development          | API Hooks                                     | 16th March |
 | Fraser McCallum   | Development          | Integrating app and fixing for demo           | 3rd April  |
+| Samuel Chen       | Development          | Connecting user endpoints                     | 28th March |
