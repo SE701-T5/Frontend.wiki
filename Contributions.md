@@ -102,3 +102,4 @@ General fields of contributions for each contributor is as follows:
 | Maggie Pedersen   | Development          | Profile Page Posts and Custom Search Hook     | 27th March |
 | Peter Zhong       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
 | Kelvin Shen       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
+| Johnny Zheng      | Development          | Sign up/Login page, Communities page UI/UX fixes    | 4th April  |
