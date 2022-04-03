@@ -90,3 +90,8 @@ General fields of contributions for each contributor is as follows:
 | Rahul Ahluwalia | RahulA2000 |
 | Samuel Chen | Sparye |
 | Yujia Wu | ywu666 |
+
+### Team 4 Contribution for A2
+| Name              | Type of Contribution | Short Description                             | Date     |
+|-------------------|----------------------|-----------------------------------------------|----------|
+|  |               |                             |  |
