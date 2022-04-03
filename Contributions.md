@@ -78,7 +78,7 @@ General fields of contributions for each contributor is as follows:
 |-------------------|----------------------|
 | Akash Ashok | akash744 |
 | Amy Lyyu | alyu201 |
-| Aryan Ronee | uoa-aron577 |
+| Aryan S Ronee | uoa-aron527 |
 | Fraser McCallum | frasermmc9 |
 | John Jia | justcrossheaven |
 | Johnny Zheng | yzhe819 |
@@ -97,3 +97,4 @@ General fields of contributions for each contributor is as follows:
 | Fraser McCallum   | Development          | API Hooks                                     | 16th March |
 | Fraser McCallum   | Development          | Integrating app and fixing for demo           | 3rd April  |
 | Samuel Chen       | Development          | Connecting user endpoints                     | 28th March |
+| Aryan S Ronee     | Development          | Profile Page Custom Hooks                     | 27th March |
