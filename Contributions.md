@@ -70,3 +70,23 @@ General fields of contributions for each contributor is as follows:
 - New Community Creation page
 - Wiki page(purposed future work)
 
+
+***
+
+### Team Name and Username
+| Full Name | GitHub Username|
+|-------------------|----------------------|
+| Akash Ashok | akash744 |
+| Amy Lyyu | alyu201 |
+| Aryan Ronee | uoa-aron577 |
+| Fraser McCallum | frasermmc9 |
+| John Jia | justcrossheaven |
+| Johnny Zheng | yzhe819 |
+| Kayla Aylward | ShenaeA |
+| Kelvin Shen | wshe874 |
+| Maggie Pederson | mped822 |
+| Owen Wang | FriedhelmWS |
+| Peter Zhong | GlockTian |
+| Rahul Ahluwalia | RahulA2000 |
+| Samuel Chen | Sparye |
+| Yujia Wu | ywu666 |
