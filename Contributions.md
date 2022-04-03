@@ -77,7 +77,7 @@ General fields of contributions for each contributor is as follows:
 | Full Name | GitHub Username|
 |-------------------|----------------------|
 | Akash Ashok | akash744 |
-| Amy Lyyu | alyu201 |
+| Amy Lyu | alyu201 |
 | Aryan S Ronee | uoa-aron527 |
 | Fraser McCallum | frasermmc9 |
 | John Jia | justcrossheaven |
@@ -103,3 +103,4 @@ General fields of contributions for each contributor is as follows:
 | Peter Zhong       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
 | Kelvin Shen       | Development          | Connect Posts, Communities, Comments endpoints| 4th April  |
 | Johnny Zheng      | Development          | Sign up/Login page, Communities page UI/UX fixes    | 4th April  |
+| Amy Lyu           | Development          | Posts UI/UX fixes                 | 4th April  |
