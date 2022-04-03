@@ -92,6 +92,6 @@ General fields of contributions for each contributor is as follows:
 | Yujia Wu | ywu666 |
 
 ### Team 4 Contribution for A2
-| Name              | Type of Contribution | Short Description                             | Date     |
-|-------------------|----------------------|-----------------------------------------------|----------|
-|                   |                      |                                               |          |
+| Name              | Type of Contribution | Short Description                             | Date       |
+|-------------------|----------------------|-----------------------------------------------|------------|
+| Fraser McCallum   | Development          | API Hooks                                     | 16th March |
