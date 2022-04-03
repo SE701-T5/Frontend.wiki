@@ -73,7 +73,7 @@ General fields of contributions for each contributor is as follows:
 
 ***
 
-### Team Name and Username
+### Front End Team Name and Username
 | Full Name | GitHub Username|
 |-------------------|----------------------|
 | Akash Ashok | akash744 |
