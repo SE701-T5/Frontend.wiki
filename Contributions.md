@@ -95,3 +95,4 @@ General fields of contributions for each contributor is as follows:
 | Name              | Type of Contribution | Short Description                             | Date       |
 |-------------------|----------------------|-----------------------------------------------|------------|
 | Fraser McCallum   | Development          | API Hooks                                     | 16th March |
+| Fraser McCallum   | Development          | Integrating app and fixing for demo           | 3rd April  |
