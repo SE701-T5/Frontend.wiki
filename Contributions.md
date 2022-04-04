@@ -105,3 +105,4 @@ General fields of contributions for each contributor is as follows:
 | Johnny Zheng      | Development          | Sign up/Login page, Communities page UI/UX fixes    | 4th April  |
 | Amy Lyu           | Development          | Posts UI/UX fixes                             | 4th April  |
 | Rahul Ahluwalia   | Development          | (Posts, Communities, Homepage) Pages UI/UX fixes    | 4th April  |
+| Owen Wang         | Development          | Change Password and Email form, Comments endpoints | 4th April  |
